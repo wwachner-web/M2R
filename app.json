@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "M2R",
+    "slug": "m2r-mitfahrplattform",
+    "scheme": "m2r",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.m2r.mitfahrplattform",
+      "versionCode": 3
+    }
+  }
+}
